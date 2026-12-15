@@ -1,0 +1,16 @@
+﻿ICD10_code,Code_description,Cat
+F32,Depressive episode,depression
+F320,Mild depressive episode,depression
+F321,Moderate depressive episode,depression
+F322,Severe depressive episode without psychotic symptoms,depression
+F323,Severe depressive episode with psychotic symptoms,depression
+F328,Other depressive episode,depression
+F329,"Depressive episode, unspecified",depression
+F33,Recurrent depressive disorder,depression
+F330,"Recurrent depressive disorder, current episode mild",depression
+F331,"Recurrent depressive disorder, current episode moderate",depression
+F332,"Recurrent depressive disorder, current episode severe without psychotic symptoms",depression
+F333,"Recurrent depressive disorder, current episode severe with psychotic symptoms",depression
+F334,"Recurrent depressive disorder, currently in remission",depression
+F338,Other recurrent depressive disorder,depression
+F339,"Recurrent depressive disorder, unspecified",depression

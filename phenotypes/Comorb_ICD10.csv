@@ -1,0 +1,804 @@
+﻿ICD10_code,Code_description,Cat
+J45,Diagnosis of Asthma,asthma
+J450,Diagnosis of Asthma,asthma
+J451,Diagnosis of Asthma,asthma
+J458,Diagnosis of Asthma,asthma
+J459,Diagnosis of Asthma,asthma
+J46,Status asthmaticus,asthma
+C00,Malignant neoplasm of lip,cancer
+C000,Malignant neoplasm: External upper lip,cancer
+C001,Malignant neoplasm: External lower lip,cancer
+C002,"Malignant neoplasm: External lip, unspecified",cancer
+C003,"Malignant neoplasm: Upper lip, inner aspect",cancer
+C004,"Malignant neoplasm: Lower lip, inner aspect",cancer
+C005,"Malignant neoplasm: Lip, unspecified, inner aspect",cancer
+C006,Malignant neoplasm: Commissure of lip,cancer
+C008,Malignant neoplasm: Overlapping lesion of lip,cancer
+C009,"Malignant neoplasm: Lip, unspecified",cancer
+C01,Malignant neoplasm of base of tongue,cancer
+C02,Malignant neoplasm of other and unspecified parts of tongue,cancer
+C020,Malignant neoplasm: Dorsal surface of tongue,cancer
+C021,Malignant neoplasm: Border of tongue,cancer
+C022,Malignant neoplasm: Ventral surface of tongue,cancer
+C023,"Malignant neoplasm: Anterior two-thirds of tongue, part unspecified",cancer
+C024,Malignant neoplasm: Lingual tonsil,cancer
+C028,Malignant neoplasm: Overlapping lesion of tongue,cancer
+C029,"Malignant neoplasm: Tongue, unspecified",cancer
+C03,Malignant neoplasm of gum,cancer
+C030,Malignant neoplasm: Upper gum,cancer
+C031,Malignant neoplasm: Lower gum,cancer
+C039,"Malignant neoplasm: Gum, unspecified",cancer
+C04,Malignant neoplasm of floor of mouth,cancer
+C040,Malignant neoplasm: Anterior floor of mouth,cancer
+C041,Malignant neoplasm: Lateral floor of mouth,cancer
+C048,Malignant neoplasm: Overlapping lesion of floor of mouth,cancer
+C049,"Malignant neoplasm: Floor of mouth, unspecified",cancer
+C05,Malignant neoplasm of palate,cancer
+C050,Malignant neoplasm: Hard palate,cancer
+C051,Malignant neoplasm: Soft palate,cancer
+C052,Malignant neoplasm: Uvula,cancer
+C058,Malignant neoplasm: Overlapping lesion of palate,cancer
+C059,"Malignant neoplasm: Palate, unspecified",cancer
+C06,Malignant neoplasm of other and unspecified parts of mouth,cancer
+C060,Malignant neoplasm: Cheek mucosa,cancer
+C061,Malignant neoplasm: Vestibule of mouth,cancer
+C062,Malignant neoplasm: Retromolar area,cancer
+C068,Malignant neoplasm: Overlapping lesion of other and unspecified parts of mouth,cancer
+C069,"Malignant neoplasm: Mouth, unspecified",cancer
+C07,Malignant neoplasm of parotid gland,cancer
+C08,Malignant neoplasm of other and unspecified major salivary glands,cancer
+C080,Malignant neoplasm: Submandibular gland,cancer
+C081,Malignant neoplasm: Sublingual gland,cancer
+C088,Malignant neoplasm: Overlapping lesion of major salivary glands,cancer
+C089,"Malignant neoplasm: Major salivary gland, unspecified",cancer
+C09,Malignant neoplasm of tonsil,cancer
+C090,Malignant neoplasm: Tonsillar fossa,cancer
+C091,Malignant neoplasm: Tonsillar pillar (anterior)(posterior),cancer
+C098,Malignant neoplasm: Overlapping lesion of tonsil,cancer
+C099,"Malignant neoplasm: Tonsil, unspecified",cancer
+C10,Malignant neoplasm of oropharynx,cancer
+C100,Malignant neoplasm: Vallecula,cancer
+C101,Malignant neoplasm: Anterior surface of epiglottis,cancer
+C102,Malignant neoplasm: Lateral wall of oropharynx,cancer
+C103,Malignant neoplasm: Posterior wall of oropharynx,cancer
+C104,Malignant neoplasm: Branchial cleft,cancer
+C108,Malignant neoplasm: Overlapping lesion of oropharynx,cancer
+C109,"Malignant neoplasm: Oropharynx, unspecified",cancer
+C11,Malignant neoplasm of nasopharynx,cancer
+C110,Malignant neoplasm: Superior wall of nasopharynx,cancer
+C111,Malignant neoplasm: Posterior wall of nasopharynx,cancer
+C112,Malignant neoplasm: Lateral wall of nasopharynx,cancer
+C113,Malignant neoplasm: Anterior wall of nasopharynx,cancer
+C118,Malignant neoplasm: Overlapping lesion of nasopharynx,cancer
+C119,"Malignant neoplasm: Nasopharynx, unspecified",cancer
+C12,Malignant neoplasm of piriform sinus,cancer
+C13,Malignant neoplasm of hypopharynx,cancer
+C130,Malignant neoplasm: Postcricoid region,cancer
+C131,"Malignant neoplasm: Aryepiglottic fold, hypopharyngeal aspect",cancer
+C132,Malignant neoplasm: Posterior wall of hypopharynx,cancer
+C138,Malignant neoplasm: Overlapping lesion of hypopharynx,cancer
+C139,"Malignant neoplasm: Hypopharynx, unspecified",cancer
+C14,"Malignant neoplasm of other and ill-defined sites in the lip, oral cavity and pharynx",cancer
+C140,"Malignant neoplasm: Pharynx, unspecified",cancer
+C142,Malignant neoplasm: Waldeyer ring,cancer
+C148,"Malignant neoplasm: Overlapping lesion of lip, oral cavity and pharynx",cancer
+C15,Malignant neoplasm of oesophagus,cancer
+C150,Malignant neoplasm: Cervical part of oesophagus,cancer
+C151,Malignant neoplasm: Thoracic part of oesophagus,cancer
+C152,Malignant neoplasm: Abdominal part of oesophagus,cancer
+C153,Malignant neoplasm: Upper third of oesophagus,cancer
+C154,Malignant neoplasm: Middle third of oesophagus,cancer
+C155,Malignant neoplasm: Lower third of oesophagus,cancer
+C158,Malignant neoplasm: Overlapping lesion of oesophagus,cancer
+C159,"Malignant neoplasm: Oesophagus, unspecified",cancer
+C16,Malignant neoplasm of stomach,cancer
+C160,Malignant neoplasm: Cardia,cancer
+C161,Malignant neoplasm: Fundus of stomach,cancer
+C162,Malignant neoplasm: Body of stomach,cancer
+C163,Malignant neoplasm: Pyloric antrum,cancer
+C164,Malignant neoplasm: Pylorus,cancer
+C165,"Malignant neoplasm: Lesser curvature of stomach, unspecified",cancer
+C166,"Malignant neoplasm: Greater curvature of stomach, unspecified",cancer
+C168,Malignant neoplasm: Overlapping lesion of stomach,cancer
+C169,"Malignant neoplasm: Stomach, unspecified",cancer
+C17,Malignant neoplasm of small intestine,cancer
+C170,Malignant neoplasm: Duodenum,cancer
+C171,Malignant neoplasm: Jejunum,cancer
+C172,Malignant neoplasm: Ileum,cancer
+C173,Malignant neoplasm: Meckel diverticulum,cancer
+C178,Malignant neoplasm: Overlapping lesion of small intestine,cancer
+C179,"Malignant neoplasm: Small intestine, unspecified",cancer
+C18,Malignant neoplasm of colon,cancer
+C180,Malignant neoplasm: Caecum,cancer
+C181,Malignant neoplasm: Appendix,cancer
+C182,Malignant neoplasm: Ascending colon,cancer
+C183,Malignant neoplasm: Hepatic flexure,cancer
+C184,Malignant neoplasm: Transverse colon,cancer
+C185,Malignant neoplasm: Splenic flexure,cancer
+C186,Malignant neoplasm: Descending colon,cancer
+C187,Malignant neoplasm: Sigmoid colon,cancer
+C188,Malignant neoplasm: Overlapping lesion of colon,cancer
+C189,"Malignant neoplasm: Colon, unspecified",cancer
+C19,Malignant neoplasm of rectosigmoid junction,cancer
+C20,Malignant neoplasm of rectum,cancer
+C21,Malignant neoplasm of anus and anal canal,cancer
+C210,"Malignant neoplasm: Anus, unspecified",cancer
+C211,Malignant neoplasm: Anal canal,cancer
+C212,Malignant neoplasm: Cloacogenic zone,cancer
+C218,"Malignant neoplasm: Overlapping lesion of rectum, anus and anal canal",cancer
+C22,Malignant neoplasm of liver and intrahepatic bile ducts,cancer
+C220,Malignant neoplasm: Liver cell carcinoma,cancer
+C221,Malignant neoplasm: Intrahepatic bile duct carcinoma,cancer
+C222,Malignant neoplasm: Hepatoblastoma,cancer
+C223,Malignant neoplasm: Angiosarcoma of liver,cancer
+C224,Malignant neoplasm: Other sarcomas of liver,cancer
+C227,Malignant neoplasm: Other specified carcinomas of liver,cancer
+C229,"Malignant neoplasm: Liver, unspecified",cancer
+C23,Malignant neoplasm of gallbladder,cancer
+C24,Malignant neoplasm of other and unspecified parts of biliary tract,cancer
+C240,Malignant neoplasm: Extrahepatic bile duct,cancer
+C241,Malignant neoplasm: Ampulla of Vater,cancer
+C248,Malignant neoplasm: Overlapping lesion of biliary tract,cancer
+C249,"Malignant neoplasm: Biliary tract, unspecified",cancer
+C25,Malignant neoplasm of pancreas,cancer
+C250,Malignant neoplasm: Head of pancreas,cancer
+C251,Malignant neoplasm: Body of pancreas,cancer
+C252,Malignant neoplasm: Tail of pancreas,cancer
+C253,Malignant neoplasm: Pancreatic duct,cancer
+C254,Malignant neoplasm: Endocrine pancreas,cancer
+C257,Malignant neoplasm: Other parts of pancreas,cancer
+C258,Malignant neoplasm: Overlapping lesion of pancreas,cancer
+C259,"Malignant neoplasm: Pancreas, unspecified",cancer
+C26,Malignant neoplasm of other and ill-defined digestive organs,cancer
+C260,"Malignant neoplasm: Intestinal tract, part unspecified",cancer
+C261,Malignant neoplasm: Spleen,cancer
+C268,Malignant neoplasm: Overlapping lesion of digestive system,cancer
+C269,Malignant neoplasm: Ill-defined sites within the digestive system,cancer
+C30,Malignant neoplasm of nasal cavity and middle ear,cancer
+C300,Malignant neoplasm: Nasal cavity,cancer
+C301,Malignant neoplasm: Middle ear,cancer
+C31,Malignant neoplasm of accessory sinuses,cancer
+C310,Malignant neoplasm: Maxillary sinus,cancer
+C311,Malignant neoplasm: Ethmoidal sinus,cancer
+C312,Malignant neoplasm: Frontal sinus,cancer
+C313,Malignant neoplasm: Sphenoidal sinus,cancer
+C318,Malignant neoplasm: Overlapping lesion of accessory sinuses,cancer
+C319,"Malignant neoplasm: Accessory sinus, unspecified",cancer
+C32,Malignant neoplasm of larynx,cancer
+C320,Malignant neoplasm: Glottis,cancer
+C321,Malignant neoplasm: Supraglottis,cancer
+C322,Malignant neoplasm: Subglottis,cancer
+C323,Malignant neoplasm: Laryngeal cartilage,cancer
+C328,Malignant neoplasm: Overlapping lesion of larynx,cancer
+C329,"Malignant neoplasm: Larynx, unspecified",cancer
+C33,Malignant neoplasm of trachea,cancer
+C34,Malignant neoplasm of bronchus and lung,cancer
+C340,Malignant neoplasm: Main bronchus,cancer
+C341,"Malignant neoplasm: Upper lobe, bronchus or lung",cancer
+C342,"Malignant neoplasm: Middle lobe, bronchus or lung",cancer
+C343,"Malignant neoplasm: Lower lobe, bronchus or lung",cancer
+C348,Malignant neoplasm: Overlapping lesion of bronchus and lung,cancer
+C349,"Malignant neoplasm: Bronchus or lung, unspecified",cancer
+C37,Malignant neoplasm of thymus,cancer
+C38,"Malignant neoplasm of heart, mediastinum and pleura",cancer
+C380,Malignant neoplasm: Heart,cancer
+C381,Malignant neoplasm: Anterior mediastinum,cancer
+C382,Malignant neoplasm: Posterior mediastinum,cancer
+C383,"Malignant neoplasm: Mediastinum, part unspecified",cancer
+C384,Malignant neoplasm: Pleura,cancer
+C388,"Malignant neoplasm: Overlapping lesion of heart, mediastinum and pleura",cancer
+C39,Malignant neoplasm of other and ill-defined sites in the respiratory system and intrathoracic organs,cancer
+C390,"Malignant neoplasm: Upper respiratory tract, part unspecified",cancer
+C398,Malignant neoplasm: Overlapping lesion of respiratory and intrathoracic organs,cancer
+C399,Malignant neoplasm: Ill-defined sites within the respiratory system,cancer
+C40,Malignant neoplasm of bone and articular cartilage of limbs,cancer
+C400,Malignant neoplasm: Scapula and long bones of upper limb,cancer
+C401,Malignant neoplasm: Short bones of upper limb,cancer
+C402,Malignant neoplasm: Long bones of lower limb,cancer
+C403,Malignant neoplasm: Short bones of lower limb,cancer
+C408,Malignant neoplasm: Overlapping lesion of bone and articular cartilage of limbs,cancer
+C409,"Malignant neoplasm: Bone and articular cartilage of limb, unspecified",cancer
+C41,Malignant neoplasm of bone and articular cartilage of other and unspecified sites,cancer
+C410,Malignant neoplasm: Bones of skull and face,cancer
+C411,Malignant neoplasm: Mandible,cancer
+C412,Malignant neoplasm: Vertebral column,cancer
+C413,"Malignant neoplasm: Ribs, sternum and clavicle",cancer
+C414,"Malignant neoplasm: Pelvic bones, sacrum and coccyx",cancer
+C418,Malignant neoplasm: Overlapping lesion of bone and articular cartilage,cancer
+C419,"Malignant neoplasm: Bone and articular cartilage, unspecified",cancer
+C43,Malignant melanoma of skin,cancer
+C430,Malignant neoplasm: Malignant melanoma of lip,cancer
+C431,"Malignant neoplasm: Malignant melanoma of eyelid, including canthus",cancer
+C432,Malignant neoplasm: Malignant melanoma of ear and external auricular canal,cancer
+C433,Malignant neoplasm: Malignant melanoma of other and unspecified parts of face,cancer
+C434,Malignant neoplasm: Malignant melanoma of scalp and neck,cancer
+C435,Malignant neoplasm: Malignant melanoma of trunk,cancer
+C436,"Malignant neoplasm: Malignant melanoma of upper limb, including shoulder",cancer
+C437,"Malignant neoplasm: Malignant melanoma of lower limb, including hip",cancer
+C438,Malignant neoplasm: Overlapping malignant melanoma of skin,cancer
+C439,"Malignant neoplasm: Malignant melanoma of skin, unspecified",cancer
+C44,Other malignant neoplasms of skin,cancer
+C440,Malignant neoplasm: Skin of lip,cancer
+C441,"Malignant neoplasm: Skin of eyelid, including canthus",cancer
+C442,Malignant neoplasm: Skin of ear and external auricular canal,cancer
+C443,Malignant neoplasm: Skin of other and unspecified parts of face,cancer
+C444,Malignant neoplasm: Skin of scalp and neck,cancer
+C445,Malignant neoplasm: Skin of trunk,cancer
+C446,"Malignant neoplasm: Skin of upper limb, including shoulder",cancer
+C447,"Malignant neoplasm: Skin of lower limb, including hip",cancer
+C448,Malignant neoplasm: Overlapping lesion of skin,cancer
+C449,"Malignant neoplasm: Malignant neoplasm of skin, unspecified",cancer
+C45,Mesothelioma,cancer
+C450,Mesothelioma of pleura,cancer
+C451,Mesothelioma of peritoneum,cancer
+C452,Mesothelioma of pericardium,cancer
+C457,Mesothelioma of other sites,cancer
+C459,"Mesothelioma, unspecified",cancer
+C46,Kaposi sarcoma,cancer
+C460,Kaposi sarcoma of skin,cancer
+C461,Kaposi sarcoma of soft tissue,cancer
+C462,Kaposi sarcoma of palate,cancer
+C463,Kaposi sarcoma of lymph nodes,cancer
+C467,Kaposi sarcoma of other sites,cancer
+C468,Kaposi sarcoma of multiple organs,cancer
+C469,"Kaposi sarcoma, unspecified",cancer
+C47,Malignant neoplasm of peripheral nerves and autonomic nervous system,cancer
+C470,"Malignant neoplasm: Peripheral nerves of head, face and neck",cancer
+C471,"Malignant neoplasm: Peripheral nerves of upper limb, including shoulder",cancer
+C472,"Malignant neoplasm: Peripheral nerves of lower limb, including hip",cancer
+C473,Malignant neoplasm: Peripheral nerves of thorax,cancer
+C474,Malignant neoplasm: Peripheral nerves of abdomen,cancer
+C475,Malignant neoplasm: Peripheral nerves of pelvis,cancer
+C476,"Malignant neoplasm: Peripheral nerves of trunk, unspecified",cancer
+C478,Malignant neoplasm: Overlapping lesion of peripheral nerves and autonomic nervous system,cancer
+C479,"Malignant neoplasm: Peripheral nerves and autonomic nervous system, unspecified",cancer
+C48,Malignant neoplasm of retroperitoneum and peritoneum,cancer
+C480,Malignant neoplasm: Retroperitoneum,cancer
+C481,Malignant neoplasm: Specified parts of peritoneum,cancer
+C482,"Malignant neoplasm: Peritoneum, unspecified",cancer
+C488,Malignant neoplasm: Overlapping lesion of retroperitoneum and peritoneum,cancer
+C49,Malignant neoplasm of other connective and soft tissue,cancer
+C490,"Malignant neoplasm: Connective and soft tissue of head, face and neck",cancer
+C491,"Malignant neoplasm: Connective and soft tissue of upper limb, including shoulder",cancer
+C492,"Malignant neoplasm: Connective and soft tissue of lower limb, including hip",cancer
+C493,Malignant neoplasm: Connective and soft tissue of thorax,cancer
+C494,Malignant neoplasm: Connective and soft tissue of abdomen,cancer
+C495,Malignant neoplasm: Connective and soft tissue of pelvis,cancer
+C496,"Malignant neoplasm: Connective and soft tissue of trunk, unspecified",cancer
+C498,Malignant neoplasm: Overlapping lesion of connective and soft tissue,cancer
+C499,"Malignant neoplasm: Connective and soft tissue, unspecified",cancer
+C50,Malignant neoplasm of breast,cancer
+C500,Malignant neoplasm: Nipple and areola,cancer
+C501,Malignant neoplasm: Central portion of breast,cancer
+C502,Malignant neoplasm: Upper-inner quadrant of breast,cancer
+C503,Malignant neoplasm: Lower-inner quadrant of breast,cancer
+C504,Malignant neoplasm: Upper-outer quadrant of breast,cancer
+C505,Malignant neoplasm: Lower-outer quadrant of breast,cancer
+C506,Malignant neoplasm: Axillary tail of breast,cancer
+C508,Malignant neoplasm: Overlapping lesion of breast,cancer
+C509,"Malignant neoplasm: Breast, unspecified",cancer
+C51,Malignant neoplasm of vulva,cancer
+C510,Malignant neoplasm: Labium majus,cancer
+C511,Malignant neoplasm: Labium minus,cancer
+C512,Malignant neoplasm: Clitoris,cancer
+C518,Malignant neoplasm: Overlapping lesion of vulva,cancer
+C519,"Malignant neoplasm: Vulva, unspecified",cancer
+C52,Malignant neoplasm of vagina,cancer
+C53,Malignant neoplasm of cervix uteri,cancer
+C530,Malignant neoplasm: Endocervix,cancer
+C531,Malignant neoplasm: Exocervix,cancer
+C538,Malignant neoplasm: Overlapping lesion of cervix uteri,cancer
+C539,"Malignant neoplasm: Cervix uteri, unspecified",cancer
+C54,Malignant neoplasm of corpus uteri,cancer
+C540,Malignant neoplasm: Isthmus uteri,cancer
+C541,Malignant neoplasm: Endometrium,cancer
+C542,Malignant neoplasm: Myometrium,cancer
+C543,Malignant neoplasm: Fundus uteri,cancer
+C548,Malignant neoplasm: Overlapping lesion of corpus uteri,cancer
+C549,"Malignant neoplasm: Corpus uteri, unspecified",cancer
+C55,"Malignant neoplasm of uterus, part unspecified",cancer
+C56,Malignant neoplasm of ovary,cancer
+C57,Malignant neoplasm of other and unspecified female genital organs,cancer
+C570,Malignant neoplasm: Fallopian tube,cancer
+C571,Malignant neoplasm: Broad ligament,cancer
+C572,Malignant neoplasm: Round ligament,cancer
+C573,Malignant neoplasm: Parametrium,cancer
+C574,"Malignant neoplasm: Uterine adnexa, unspecified",cancer
+C577,Malignant neoplasm: Other specified female genital organs,cancer
+C578,Malignant neoplasm: Overlapping lesion of female genital organs,cancer
+C579,"Malignant neoplasm: Female genital organ, unspecified",cancer
+C58,Malignant neoplasm of placenta,cancer
+C60,Malignant neoplasm of penis,cancer
+C600,Malignant neoplasm: Prepuce,cancer
+C601,Malignant neoplasm: Glans penis,cancer
+C602,Malignant neoplasm: Body of penis,cancer
+C608,Malignant neoplasm: Overlapping lesion of penis,cancer
+C609,"Malignant neoplasm: Penis, unspecified",cancer
+C61,Malignant neoplasm of prostate,cancer
+C62,Malignant neoplasm of testis,cancer
+C620,Malignant neoplasm: Undescended testis,cancer
+C621,Malignant neoplasm: Descended testis,cancer
+C629,"Malignant neoplasm: Testis, unspecified",cancer
+C63,Malignant neoplasm of other and unspecified male genital organs,cancer
+C630,Malignant neoplasm: Epididymis,cancer
+C631,Malignant neoplasm: Spermatic cord,cancer
+C632,Malignant neoplasm: Scrotum,cancer
+C637,Malignant neoplasm: Other specified male genital organs,cancer
+C638,Malignant neoplasm: Overlapping lesion of male genital organs,cancer
+C639,"Malignant neoplasm: Male genital organ, unspecified",cancer
+C64,"Malignant neoplasm of kidney, except renal pelvis",cancer
+C65,Malignant neoplasm of renal pelvis,cancer
+C66,Malignant neoplasm of ureter,cancer
+C67,Malignant neoplasm of bladder,cancer
+C670,Malignant neoplasm: Trigone of bladder,cancer
+C671,Malignant neoplasm: Dome of bladder,cancer
+C672,Malignant neoplasm: Lateral wall of bladder,cancer
+C673,Malignant neoplasm: Anterior wall of bladder,cancer
+C674,Malignant neoplasm: Posterior wall of bladder,cancer
+C675,Malignant neoplasm: Bladder neck,cancer
+C676,Malignant neoplasm: Ureteric orifice,cancer
+C677,Malignant neoplasm: Urachus,cancer
+C678,Malignant neoplasm: Overlapping lesion of bladder,cancer
+C679,"Malignant neoplasm: Bladder, unspecified",cancer
+C68,Malignant neoplasm of other and unspecified urinary organs,cancer
+C680,Malignant neoplasm: Urethra,cancer
+C681,Malignant neoplasm: Paraurethral gland,cancer
+C688,Malignant neoplasm: Overlapping lesion of urinary organs,cancer
+C689,"Malignant neoplasm: Urinary organ, unspecified",cancer
+C69,Malignant neoplasm of eye and adnexa,cancer
+C690,Malignant neoplasm: Conjunctiva,cancer
+C691,Malignant neoplasm: Cornea,cancer
+C692,Malignant neoplasm: Retina,cancer
+C693,Malignant neoplasm: Choroid,cancer
+C694,Malignant neoplasm: Ciliary body,cancer
+C695,Malignant neoplasm: Lacrimal gland and duct,cancer
+C696,Malignant neoplasm: Orbit,cancer
+C698,Malignant neoplasm: Overlapping lesion of eye and adnexa,cancer
+C699,"Malignant neoplasm: Eye, unspecified",cancer
+C70,Malignant neoplasm of meninges,cancer
+C700,Malignant neoplasm: Cerebral meninges,cancer
+C701,Malignant neoplasm: Spinal meninges,cancer
+C709,"Malignant neoplasm: Meninges, unspecified",cancer
+C71,Malignant neoplasm of brain,cancer
+C710,"Malignant neoplasm: Cerebrum, except lobes and ventricles",cancer
+C711,Malignant neoplasm: Frontal lobe,cancer
+C712,Malignant neoplasm: Temporal lobe,cancer
+C713,Malignant neoplasm: Parietal lobe,cancer
+C714,Malignant neoplasm: Occipital lobe,cancer
+C715,Malignant neoplasm: Cerebral ventricle,cancer
+C716,Malignant neoplasm: Cerebellum,cancer
+C717,Malignant neoplasm: Brain stem,cancer
+C718,Malignant neoplasm: Overlapping lesion of brain,cancer
+C719,"Malignant neoplasm: Brain, unspecified",cancer
+C72,"Malignant neoplasm of spinal cord, cranial nerves and other parts of central nervous system",cancer
+C720,Malignant neoplasm: Spinal cord,cancer
+C721,Malignant neoplasm: Cauda equina,cancer
+C722,Malignant neoplasm: Olfactory nerve,cancer
+C723,Malignant neoplasm: Optic nerve,cancer
+C724,Malignant neoplasm: Acoustic nerve,cancer
+C725,Malignant neoplasm: Other and unspecified cranial nerves,cancer
+C728,Malignant neoplasm: Overlapping lesion of brain and other parts of central nervous system,cancer
+C729,"Malignant neoplasm: Central nervous system, unspecified",cancer
+C73,Malignant neoplasm of thyroid gland,cancer
+C74,Malignant neoplasm of adrenal gland,cancer
+C740,Malignant neoplasm: Cortex of adrenal gland,cancer
+C741,Malignant neoplasm: Medulla of adrenal gland,cancer
+C749,"Malignant neoplasm: Adrenal gland, unspecified",cancer
+C75,Malignant neoplasm of other endocrine glands and related structures,cancer
+C750,Malignant neoplasm: Parathyroid gland,cancer
+C751,Malignant neoplasm: Pituitary gland,cancer
+C752,Malignant neoplasm: Craniopharyngeal duct,cancer
+C753,Malignant neoplasm: Pineal gland,cancer
+C754,Malignant neoplasm: Carotid body,cancer
+C755,Malignant neoplasm: Aortic body and other paraganglia,cancer
+C758,"Malignant neoplasm: Pluriglandular involvement, unspecified",cancer
+C759,"Malignant neoplasm: Endocrine gland, unspecified",cancer
+C76,Malignant neoplasm of other and ill-defined sites,cancer
+C760,"Malignant neoplasm of other and ill-defined sites: Head, face and neck",cancer
+C761,Malignant neoplasm of other and ill-defined sites: Thorax,cancer
+C762,Malignant neoplasm of other and ill-defined sites: Abdomen,cancer
+C763,Malignant neoplasm of other and ill-defined sites: Pelvis,cancer
+C764,Malignant neoplasm of other and ill-defined sites: Upper limb,cancer
+C765,Malignant neoplasm of other and ill-defined sites: Lower limb,cancer
+C767,Malignant neoplasm of other and ill-defined sites: Other ill-defined sites,cancer
+C768,Malignant neoplasm of other and ill-defined sites: Overlapping lesion of other and ill-defined sites,cancer
+C77,Secondary and unspecified malignant neoplasm of lymph nodes,cancer
+C770,"Secondary and unspecified malignant neoplasm: Lymph nodes of head, face and neck",cancer
+C771,Secondary and unspecified malignant neoplasm: Intrathoracic lymph nodes,cancer
+C772,Secondary and unspecified malignant neoplasm: Intra-abdominal lymph nodes,cancer
+C773,Secondary and unspecified malignant neoplasm: Axillary and upper limb lymph nodes,cancer
+C774,Secondary and unspecified malignant neoplasm: Inguinal and lower limb lymph nodes,cancer
+C775,Secondary and unspecified malignant neoplasm: Intrapelvic lymph nodes,cancer
+C778,Secondary and unspecified malignant neoplasm: Lymph nodes of multiple regions,cancer
+C779,"Secondary and unspecified malignant neoplasm: Lymph node, unspecified",cancer
+C78,Secondary malignant neoplasm of respiratory and digestive organs,cancer
+C780,Secondary malignant neoplasm of lung,cancer
+C781,Secondary malignant neoplasm of mediastinum,cancer
+C782,Secondary malignant neoplasm of pleura,cancer
+C783,Secondary malignant neoplasm of other and unspecified respiratory organs,cancer
+C784,Secondary malignant neoplasm of small intestine,cancer
+C785,Secondary malignant neoplasm of large intestine and rectum,cancer
+C786,Secondary malignant neoplasm of retroperitoneum and peritoneum,cancer
+C787,Secondary malignant neoplasm of liver and intrahepatic bile duct,cancer
+C788,Secondary malignant neoplasm of other and unspecified digestive organs,cancer
+C79,Secondary malignant neoplasm of other and unspecified sites,cancer
+C790,Secondary malignant neoplasm of kidney and renal pelvis,cancer
+C791,Secondary malignant neoplasm of bladder and other and unspecified urinary organs,cancer
+C792,Secondary malignant neoplasm of skin,cancer
+C793,Secondary malignant neoplasm of brain and cerebral meninges,cancer
+C794,Secondary malignant neoplasm of other and unspecified parts of nervous system,cancer
+C795,Secondary malignant neoplasm of bone and bone marrow,cancer
+C796,Secondary malignant neoplasm of ovary,cancer
+C797,Secondary malignant neoplasm of adrenal gland,cancer
+C798,Secondary malignant neoplasm of other specified sites,cancer
+C799,"Secondary malignant neoplasm, unspecified site",cancer
+C80,"Malignant neoplasm, without specification of site",cancer
+C800,"Malignant neoplasm, primary site unknown, so stated",cancer
+C809,"Malignant neoplasm, primary site unspecified",cancer
+C81,Hodgkin lymphoma,cancer
+C810,Nodular lymphocyte predominant Hodgkin lymphoma,cancer
+C811,Nodular sclerosis classical Hodgkin lymphoma,cancer
+C812,Mixed cellularity classical Hodgkin lymphoma,cancer
+C813,Lymphocyte depleted classical Hodgkin lymphoma,cancer
+C814,Lymphocyte-rich (classical) Hodgkin lymphoma,cancer
+C817,Other classical Hodgkin lymphoma,cancer
+C819,"Hodgkin lymphoma, unspecified",cancer
+C82,Follicular lymphoma,cancer
+C820,Follicular lymphoma grade I,cancer
+C821,Follicular lymphoma grade II,cancer
+C822,"Follicular lymphoma grade III, unspecified",cancer
+C823,Follicular lymphoma grade IIIa,cancer
+C824,Follicular lymphoma grade IIIb,cancer
+C825,Diffuse follicle centre lymphoma,cancer
+C826,Cutaneous follicle centre lymphoma,cancer
+C827,Other types of follicular lymphoma,cancer
+C829,"Follicular lymphoma, unspecified",cancer
+C83,Non-follicular lymphoma,cancer
+C830,Small cell B-cell lymphoma,cancer
+C831,Mantle cell lymphoma,cancer
+C833,Diffuse large B-cell lymphoma,cancer
+C835,Lymphoblastic (diffuse) lymphoma,cancer
+C837,Burkitt lymphoma,cancer
+C838,Other non-follicular lymphoma,cancer
+C839,"Non-follicular (diffuse) lymphoma, unspecified",cancer
+C84,Mature T/NK-cell lymphomas,cancer
+C840,Mycosis fungoides,cancer
+C841,SÃ©zary disease,cancer
+C844,"Peripheral T-cell lymphoma, not elsewhere classified",cancer
+C845,Other mature T/NK-cell lymphomas,cancer
+C846,"Anaplastic large cell lymphoma, ALK-positive",cancer
+C847,"Anaplastic large cell lymphoma, ALK-negative",cancer
+C848,"Cutaneous T-cell lymphoma, unspecified",cancer
+C849,"Mature T/NK-cell lymphoma, unspecified",cancer
+C85,Other and unspecified types of non-Hodgkin lymphoma,cancer
+C851,"B-cell lymphoma, unspecified",cancer
+C852,Mediastinal (thymic) large B-cell lymphoma,cancer
+C857,Other specified types of non-Hodgkin lymphoma,cancer
+C859,"Non-Hodgkin lymphoma, unspecified",cancer
+C86,Other specified types of T/NK-cell lymphoma,cancer
+C860,"Extranodal NK/T-cell lymphoma, nasal type",cancer
+C861,Hepatosplenic T-cell lymphoma,cancer
+C862,Enteropathy-type (intestinal) T-cell lymphoma,cancer
+C863,Subcutaneous panniculitis-like T-cell lymphoma,cancer
+C864,Blastic NK-cell lymphoma,cancer
+C865,Angioimmunoblastic T-cell lymphoma,cancer
+C866,Primary cutaneous CD30-positive T-cell proliferations,cancer
+C88,Malignant immunoproliferative diseases,cancer
+C880,WaldenstrÃ¶m macroglobulinaemia,cancer
+C882,Other heavy chain disease,cancer
+C883,Immunoproliferative small intestinal disease,cancer
+C884,Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue [MALT-lyphoma],cancer
+C887,Other malignant immunoproliferative diseases,cancer
+C889,"Malignant immunoproliferative disease, unspecified",cancer
+C90,Multiple myeloma and malignant plasma cell neoplasms,cancer
+C900,Multiple myeloma,cancer
+C901,Plasma cell leukaemia,cancer
+C902,Extramedullary plasmacytoma,cancer
+C903,Solitary plasmacytoma,cancer
+C91,Lymphoid leukaemia,cancer
+C910,Acute lymphoblastic leukaemia [ALL],cancer
+C911,Chronic lymphocytic leukaemia of B-cell type,cancer
+C913,Prolymphocytic leukaemia of B-cell type,cancer
+C914,Hairy-cell leukaemia,cancer
+C915,Adult T-cell lymphoma/leukaemia [HTLV-1-associated],cancer
+C916,Prolymphocytic leukaemia of T-cell type,cancer
+C917,Other lymphoid leukaemia,cancer
+C918,Mature B-cell leukaemia Burkitt-type,cancer
+C919,"Lymphoid leukaemia, unspecified",cancer
+C92,Myeloid leukaemia,cancer
+C920,Acute myeloblastic leukaemia [AML],cancer
+C921,"Chronic myeloid leukaemia [CML], BCR/ABL-positive",cancer
+C922,"Atypical chronic myeloid leukaemia, BCR/ABL- negative",cancer
+C923,Myeloid sarcoma,cancer
+C924,Acute promyelocytic leukaemia [PML],cancer
+C925,Acute myelomonocytic leukaemia,cancer
+C926,Acute myeloid leukaemia with 11q23-abnormality,cancer
+C927,Other myeloid leukaemia,cancer
+C928,Acute myeloid leukaemia with multilineage dysplasia,cancer
+C929,"Myeloid leukaemia, unspecified",cancer
+C93,Monocytic leukaemia,cancer
+C930,Acute monoblastic/monocytic leukaemia,cancer
+C931,Chronic myelomonocytic leukaemia,cancer
+C933,Juvenile myelomonocytic leukaemia,cancer
+C937,Other monocytic leukaemia,cancer
+C939,"Monocytic leukaemia, unspecified",cancer
+C94,Other leukaemias of specified cell type,cancer
+C940,Acute erythroid leukaemia,cancer
+C942,Acute megakaryoblastic leukaemia,cancer
+C943,Mast cell leukaemia,cancer
+C944,Acute panmyelosis with myelofibrosis,cancer
+C946,"Myelodysplastic and myeloproliferative disease, not elsewhere classified",cancer
+C947,Other specified leukaemias,cancer
+C95,Leukaemia of unspecified cell type,cancer
+C950,Acute leukaemia of unspecified cell type,cancer
+C951,Chronic leukaemia of unspecified cell type,cancer
+C957,Other leukaemia of unspecified cell type,cancer
+C959,"Leukaemia, unspecified",cancer
+C96,"Other and unspecified malignant neoplasms of lymphoid, haematopoietic and related tissue",cancer
+C960,Multifocal and multisystemic (disseminated) Langerhans-cell histiocytosis [Letterer-Siwe disease],cancer
+C962,Malignant mast cell tumour,cancer
+C964,Sarcoma of dendritic cells (accessory cells),cancer
+C965,Multifocal and unisystemic Langerhans-cell histiocytosis,cancer
+C966,Unifocal Langerhans-cell histiocytosis,cancer
+C967,"Other specified malignant neoplasms of lymphoid, haematopoietic and related tissue",cancer
+C968,Histiocytic sarcoma,cancer
+C969,"Malignant neoplasm of lymphoid, haematopoietic and related tissue, unspecified",cancer
+C97,Malignant neoplasms of independent (primary) multiple sites,cancer
+N18,Chronic kidney disease,ckd
+N181,"Chronic kidney disease, stage 1",ckd
+N182,"Chronic kidney disease, stage 2",ckd
+N183,"Chronic kidney disease, stage 3",ckd
+N184,"Chronic kidney disease, stage 4",ckd
+N185,"Chronic kidney disease, stage 5",ckd
+N189,"Chronic kidney disease, unspecified",ckd
+J41,Simple and mucopurulent chronic bronchitis,copd
+J410,Simple chronic bronchitis,copd
+J411,Mucopurulent chronic bronchitis,copd
+J418,Mixed simple and mucopurulent chronic bronchitis,copd
+J42,Unspecified chronic bronchitis,copd
+J43,Emphysema,copd
+J430,MacLeod syndrome,copd
+J431,Panlobular emphysema,copd
+J432,Centrilobular emphysema,copd
+J438,Other emphysema,copd
+J439,"Emphysema, unspecified",copd
+J44,Other chronic obstructive pulmonary disease,copd
+J440,Chronic obstructive pulmonary disease with acute lower respiratory infection,copd
+J441,"Chronic obstructive pulmonary disease with acute exacerbation, unspecified",copd
+J448,Other specified chronic obstructive pulmonary disease,copd
+J449,"Chronic obstructive pulmonary disease, unspecified",copd
+I48,Atrial fibrillation and flutter,afib
+I480,Paroxysmal atrial fibrillation,afib
+I481,Persistent atrial fibrillation,afib
+I482,Chronic atrial fibrillation,afib
+I483,Typical atrial flutter,afib
+I484,Atypical atrial flutter,afib
+I489,"Atrial fibrillation and atrial flutter, unspecified",afib
+I20,Angina pectoris,chd
+I200,Unstable angina,chd
+I208,Other forms of angina pectoris,chd
+I209,"Angina pectoris, unspecified",chd
+I21,Acute myocardial infarction,chd
+I210,Acute transmural myocardial infarction of anterior wall,chd
+I211,Acute transmural myocardial infarction of inferior wall,chd
+I212,Acute transmural myocardial infarction of other sites,chd
+I213,Acute transmural myocardial infarction of unspecified site,chd
+I214,Acute subendocardial myocardial infarction,chd
+I219,"Acute myocardial infarction, unspecified",chd
+I22,Subsequent myocardial infarction,chd
+I220,Subsequent myocardial infarction of anterior wall,chd
+I221,Subsequent myocardial infarction of inferior wall,chd
+I228,Subsequent myocardial infarction of other sites,chd
+I229,Subsequent myocardial infarction of unspecified site,chd
+I23,Certain current complications following acute myocardial infarction,chd
+I230,Haemopericardium as current complication following acute myocardial infarction,chd
+I231,Atrial septal defect as current complication following acute myocardial infarction,chd
+I232,Ventricular septal defect as current complication following acute myocardial infarction,chd
+I233,Rupture of cardiac wall without haemopericardium as current complication following acute myocardial infarction,chd
+I234,Rupture of chordae tendineae as current complication following acute myocardial infarction,chd
+I235,Rupture of papillary muscle as current complication following acute myocardial infarction,chd
+I236,"Thrombosis of atrium, auricular appendage, and ventricle as current complications following acute myocardial infarction",chd
+I238,Other current complications following acute myocardial infarction,chd
+I24,Other acute ischaemic heart diseases,chd
+I240,Coronary thrombosis not resulting in myocardial infarction,chd
+I241,Dressler syndrome,chd
+I248,Other forms of acute ischaemic heart disease,chd
+I249,"Acute ischaemic heart disease, unspecified",chd
+I25,Chronic ischaemic heart disease,chd
+I250,"Atherosclerotic cardiovascular disease, so described",chd
+I251,Atherosclerotic heart disease,chd
+I252,Old myocardial infarction,chd
+I255,Ischaemic cardiomyopathy,chd
+I256,Silent myocardial ischaemia,chd
+I258,Other forms of chronic ischaemic heart disease,chd
+I259,"Chronic ischaemic heart disease, unspecified",chd
+E10,Type 1 diabetes mellitus,diabetes
+E100,Type 1 diabetes mellitus: With coma,diabetes
+E101,Type 1 diabetes mellitus: With ketoacidosis,diabetes
+E102,Type 1 diabetes mellitus: With renal complications,diabetes
+E103,Type 1 diabetes mellitus: With ophthalmic complications,diabetes
+E104,Type 1 diabetes mellitus: With neurological complications,diabetes
+E105,Type 1 diabetes mellitus: With peripheral circulatory complications,diabetes
+E106,Type 1 diabetes mellitus: With other specified complications,diabetes
+E107,Type 1 diabetes mellitus: With multiple complications,diabetes
+E108,Type 1 diabetes mellitus: With unspecified complications,diabetes
+E109,Type 1 diabetes mellitus: Without complications,diabetes
+E11,Type 2 diabetes mellitus,diabetes
+E110,Type 2 diabetes mellitus: With coma,diabetes
+E111,Type 2 diabetes mellitus: With ketoacidosis,diabetes
+E112,Type 2 diabetes mellitus: With renal complications,diabetes
+E113,Type 2 diabetes mellitus: With ophthalmic complications,diabetes
+E114,Type 2 diabetes mellitus: With neurological complications,diabetes
+E115,Type 2 diabetes mellitus: With peripheral circulatory complications,diabetes
+E116,Type 2 diabetes mellitus: With other specified complications,diabetes
+E117,Type 2 diabetes mellitus: With multiple complications,diabetes
+E118,Type 2 diabetes mellitus: With unspecified complications,diabetes
+E119,Type 2 diabetes mellitus: Without complications,diabetes
+E12,Malnutrition-related diabetes mellitus,diabetes
+E120,Malnutrition-related diabetes mellitus: With coma,diabetes
+E121,Malnutrition-related diabetes mellitus: With ketoacidosis,diabetes
+E122,Malnutrition-related diabetes mellitus: With renal complications,diabetes
+E123,Malnutrition-related diabetes mellitus: With ophthalmic complications,diabetes
+E124,Malnutrition-related diabetes mellitus: With neurological complications,diabetes
+E125,Malnutrition-related diabetes mellitus: With peripheral circulatory complications,diabetes
+E126,Malnutrition-related diabetes mellitus: With other specified complications,diabetes
+E127,Malnutrition-related diabetes mellitus: With multiple complications,diabetes
+E128,Malnutrition-related diabetes mellitus: With unspecified complications,diabetes
+E129,Malnutrition-related diabetes mellitus: Without complications,diabetes
+E13,Other specified diabetes mellitus,diabetes
+E130,Other specified diabetes mellitus: With coma,diabetes
+E131,Other specified diabetes mellitus: With ketoacidosis,diabetes
+E132,Other specified diabetes mellitus: With renal complications,diabetes
+E133,Other specified diabetes mellitus: With ophthalmic complications,diabetes
+E134,Other specified diabetes mellitus: With neurological complications,diabetes
+E135,Other specified diabetes mellitus: With peripheral circulatory complications,diabetes
+E136,Other specified diabetes mellitus: With other specified complications,diabetes
+E137,Other specified diabetes mellitus: With multiple complications,diabetes
+E138,Other specified diabetes mellitus: With unspecified complications,diabetes
+E139,Other specified diabetes mellitus: Without complications,diabetes
+E14,Unspecified diabetes mellitus,diabetes
+E140,Unspecified diabetes mellitus: With coma,diabetes
+E141,Unspecified diabetes mellitus: With ketoacidosis,diabetes
+E142,Unspecified diabetes mellitus: With renal complications,diabetes
+E143,Unspecified diabetes mellitus: With ophthalmic complications,diabetes
+E144,Unspecified diabetes mellitus: With neurological complications,diabetes
+E145,Unspecified diabetes mellitus: With peripheral circulatory complications,diabetes
+E146,Unspecified diabetes mellitus: With other specified complications,diabetes
+E147,Unspecified diabetes mellitus: With multiple complications,diabetes
+E148,Unspecified diabetes mellitus: With unspecified complications,diabetes
+E149,Unspecified diabetes mellitus: Without complications,diabetes
+G590,Diabetic mononeuropathy,diabetes
+G632,Diabetic polyneuropathy,diabetes
+H280,Diabetic cataract,diabetes
+H360,Diabetic retinopathy,diabetes
+M142,Diabetic arthropathy,diabetes
+N083,Glomerular disorders in diabetes mellitus,diabetes
+O240,"Diabetes mellitus in pregnancy: Pre-existing diabetes mellitus, insulin-dependent",diabetes
+O241,"Diabetes mellitus in pregnancy: Pre-existing diabetes mellitus, non-insulin-dependent",diabetes
+O243,"Diabetes mellitus in pregnancy: Pre-existing diabetes mellitus, unspecified",diabetes
+O242,Diabetes mellitus in pregnancy: Pre-existing malnutrition-related diabetes mellitus,diabetes
+G40,Epilepsy,epilepsy
+G400,Localization-related (focal)(partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset,epilepsy
+G401,Localization-related (focal)(partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures,epilepsy
+G402,Localization-related (focal)(partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures,epilepsy
+G403,Generalized idiopathic epilepsy and epileptic syndromes,epilepsy
+G404,Other generalized epilepsy and epileptic syndromes,epilepsy
+G405,Special epileptic syndromes,epilepsy
+G406,"Grand mal seizures, unspecified (with or without petit mal)",epilepsy
+G407,"Petit mal, unspecified, without grand mal seizures",epilepsy
+G408,Other epilepsy,epilepsy
+G409,"Epilepsy, unspecified",epilepsy
+G41,Status epilepticus,epilepsy
+G410,Grand mal status epilepticus,epilepsy
+G411,Petit mal status epilepticus,epilepsy
+G412,Complex partial status epilepticus,epilepsy
+G418,Other status epilepticus,epilepsy
+G419,"Status epilepticus, unspecified",epilepsy
+I10,Essential (primary) hypertension,hypertension
+I11,Hypertensive heart disease,hypertension
+I110,Hypertensive heart disease with (congestive) heart failure,hypertension
+I119,Hypertensive heart disease without (congestive) heart failure,hypertension
+I12,Hypertensive renal disease,hypertension
+I120,Hypertensive renal disease with renal failure,hypertension
+I129,Hypertensive renal disease without renal failure,hypertension
+I13,Hypertensive heart and renal disease,hypertension
+I130,Hypertensive heart and renal disease with (congestive) heart failure,hypertension
+I131,Hypertensive heart and renal disease with renal failure,hypertension
+I132,Hypertensive heart and renal disease with both (congestive) heart failure and renal failure,hypertension
+I139,"Hypertensive heart and renal disease, unspecified",hypertension
+I15,Secondary hypertension,hypertension
+I150,Renovascular hypertension,hypertension
+I151,Hypertension secondary to other renal disorders,hypertension
+I152,Hypertension secondary to endocrine disorders,hypertension
+I158,Other secondary hypertension,hypertension
+I159,"Secondary hypertension, unspecified",hypertension
+G45,Transient cerebral ischaemic attacks and related syndromes,stroke
+G450,Vertebro-basilar artery syndrome,stroke
+G451,Carotid artery syndrome (hemispheric),stroke
+G452,Multiple and bilateral precerebral artery syndromes,stroke
+G453,Amaurosis fugax,stroke
+G454,Transient global amnesia,stroke
+G458,Other transient cerebral ischaemic attacks and related syndromes,stroke
+G459,"Transient cerebral ischaemic attack, unspecified",stroke
+G46,Vascular syndromes of brain in cerebrovascular diseases,stroke
+G460,Middle cerebral artery syndrome,stroke
+G461,Anterior cerebral artery syndrome,stroke
+G462,Posterior cerebral artery syndrome,stroke
+G463,Brain stem stroke syndrome,stroke
+G464,Cerebellar stroke syndrome,stroke
+G465,Pure motor lacunar syndrome,stroke
+G466,Pure sensory lacunar syndrome,stroke
+G467,Other lacunar syndromes,stroke
+G468,Other vascular syndromes of brain in cerebrovascular diseases,stroke
+I60,Subarachnoid haemorrhage,stroke
+I600,Subarachnoid haemorrhage from carotid siphon and bifurcation,stroke
+I601,Subarachnoid haemorrhage from middle cerebral artery,stroke
+I602,Subarachnoid haemorrhage from anterior communicating artery,stroke
+I603,Subarachnoid haemorrhage from posterior communicating artery,stroke
+I604,Subarachnoid haemorrhage from basilar artery,stroke
+I605,Subarachnoid haemorrhage from vertebral artery,stroke
+I606,Subarachnoid haemorrhage from other intracranial arteries,stroke
+I607,"Subarachnoid haemorrhage from intracranial artery, unspecified",stroke
+I608,Other subarachnoid haemorrhage,stroke
+I609,"Subarachnoid haemorrhage, unspecified",stroke
+I61,Intracerebral haemorrhage,stroke
+I610,"Intracerebral haemorrhage in hemisphere, subcortical",stroke
+I611,"Intracerebral haemorrhage in hemisphere, cortical",stroke
+I612,"Intracerebral haemorrhage in hemisphere, unspecified",stroke
+I613,Intracerebral haemorrhage in brain stem,stroke
+I614,Intracerebral haemorrhage in cerebellum,stroke
+I615,"Intracerebral haemorrhage, intraventricular",stroke
+I616,"Intracerebral haemorrhage, multiple localized",stroke
+I618,Other intracerebral haemorrhage,stroke
+I619,"Intracerebral haemorrhage, unspecified",stroke
+I63,Cerebral infarction,stroke
+I630,Cerebral infarction due to thrombosis of precerebral arteries,stroke
+I631,Cerebral infarction due to embolism of precerebral arteries,stroke
+I632,Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,stroke
+I633,Cerebral infarction due to thrombosis of cerebral arteries,stroke
+I634,Cerebral infarction due to embolism of cerebral arteries,stroke
+I635,Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,stroke
+I636,"Cerebral infarction due to cerebral venous thrombosis, nonpyogenic",stroke
+I638,Other cerebral infarction,stroke
+I639,"Cerebral infarction, unspecified",stroke
+I64,"Stroke, not specified as haemorrhage or infarction",stroke
+I65,"Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction",stroke
+I650,Occlusion and stenosis of vertebral artery,stroke
+I651,Occlusion and stenosis of basilar artery,stroke
+I652,Occlusion and stenosis of carotid artery,stroke
+I653,Occlusion and stenosis of multiple and bilateral precerebral arteries,stroke
+I658,Occlusion and stenosis of other precerebral artery,stroke
+I659,Occlusion and stenosis of unspecified precerebral artery,stroke
+I66,"Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction",stroke
+I660,Occlusion and stenosis of middle cerebral artery,stroke
+I661,Occlusion and stenosis of anterior cerebral artery,stroke
+I662,Occlusion and stenosis of posterior cerebral artery,stroke
+I663,Occlusion and stenosis of cerebellar arteries,stroke
+I664,Occlusion and stenosis of multiple and bilateral cerebral arteries,stroke
+I668,Occlusion and stenosis of other cerebral artery,stroke
+I669,Occlusion and stenosis of unspecified cerebral artery,stroke
+I691,Sequelae of intracerebral haemorrhage,stroke
+I693,,stroke
+I694,"Sequelae of stroke, not specified as haemorrhage or infarction",stroke
+I731,Thromboangiitis obliterans [Buerger],pad
+I738,Other specified peripheral vascular diseases,pad
+I739,"Peripheral vascular disease, unspecified",pad
+I743,Embolism and thrombosis of arteries of lower extremities,pad
+I744,"Embolism and thrombosis of arteries of extremities, unspecified",pad
+I745,Embolism and thrombosis of iliac artery,pad
+J990,Rheumatoid lung disease,ra
+M05,Seropositive rheumatoid arthritis,ra
+M050,Felty syndrome,ra
+M051,Rheumatoid lung disease,ra
+M052,Rheumatoid vasculitis,ra
+M053,Rheumatoid arthritis with involvement of other organs and stems,ra
+M058,Other seropositive rheumatoid arthritis,ra
+M059,Seropositive rheumatoid arthritis unspecified,ra
+M06,Other rheumatoid arthritis,ra
+M060,Seronegative rheumatoid arthritis,ra
+M061,Adult onset Still disease,ra
+M062,Rheumatoid Bursitis,ra
+M063,Rheumatoid nodule,ra
+M064,Inflammatory polyarthropy,ra
+M068,Other specified rheumatoid arthritis,ra
+M069,Rheumatoid arthritis unspecified,ra

@@ -1,0 +1,10 @@
+﻿ICD10_code,Code_description,Cat
+I110,Hypertensive heart disease with (congestive) heart failure,HF
+I255,Ischaemic cardiomyopathy,CM
+I420,Dilated cardiomyopathy,CM
+I429,"Cardiomyopathy, unspecified",CM
+I500,Congestive heart failure,HF
+I501,Left ventricular failure,HF
+I509,"Heart failure, unspecified",HF
+I130,Hypertensive renal disease with (congestive) heart failure,HESDeath
+I132,Hypertensive heart and renal disease with both (congestive) heart failure and renal failure,HESDeath

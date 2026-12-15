@@ -1,0 +1,126 @@
+﻿ICD10_code,Code_description,Cat
+F38,Other mood disorders,anxmoodsh
+F380,Other single mood disorder,anxmoodsh
+F381,Other recurrent mood disorder,anxmoodsh
+F388,Other specified mood disorder,anxmoodsh
+F39,Unspecified mood disorder,anxmoodsh
+F34,Persistent mood disorders,anxmoodsh
+F340,Cyclothymia,anxmoodsh
+F341,Dysthymia,anxmoodsh
+F348,Other persistent mood disorder,anxmoodsh
+F349,"Persistent mood disorder, unspecified",anxmoodsh
+F40,Phobic anxiety disorder,anxmoodsh
+F400,Agoraphobia,anxmoodsh
+F401,Social phobias,anxmoodsh
+F402,Specific phobias,anxmoodsh
+F408,Other phobic anxiety disorder,anxmoodsh
+F409,"Phobic anxiety disorder, unspecified",anxmoodsh
+F41,Other anxiety disorders,anxmoodsh
+F410,Panic disorder,anxmoodsh
+F411,Generalised anxiety disorder,anxmoodsh
+F412,Mixed anxiety and depressive disorder,anxmoodsh
+F413,Other mixed anxiety disorder,anxmoodsh
+F418,Other specified anxiety disorder,anxmoodsh
+F419,"Anxiety disorder, unspecified",anxmoodsh
+Y10,Event of undetermined intent,anxmoodsh
+Y11,Event of undetermined intent,anxmoodsh
+Y12,Event of undetermined intent,anxmoodsh
+Y13,Event of undetermined intent,anxmoodsh
+Y14,Event of undetermined intent,anxmoodsh
+Y15,Event of undetermined intent,anxmoodsh
+Y16,Event of undetermined intent,anxmoodsh
+Y17,Event of undetermined intent,anxmoodsh
+Y170,Event of undetermined intent,anxmoodsh
+Y171,Event of undetermined intent,anxmoodsh
+Y172,Event of undetermined intent,anxmoodsh
+Y173,Event of undetermined intent,anxmoodsh
+Y174,Event of undetermined intent,anxmoodsh
+Y178,Event of undetermined intent,anxmoodsh
+Y179,Event of undetermined intent,anxmoodsh
+Y20,Event of undetermined intent,anxmoodsh
+Y21,Event of undetermined intent,anxmoodsh
+Y22,Event of undetermined intent,anxmoodsh
+Y23,Event of undetermined intent,anxmoodsh
+Y24,Event of undetermined intent,anxmoodsh
+Y25,Event of undetermined intent,anxmoodsh
+Y26,Event of undetermined intent,anxmoodsh
+Y27,Event of undetermined intent,anxmoodsh
+Y28,Event of undetermined intent,anxmoodsh
+Y30,Event of undetermined intent,anxmoodsh
+Y31,Event of undetermined intent,anxmoodsh
+Y32,Event of undetermined intent,anxmoodsh
+Y33,Event of undetermined intent,anxmoodsh
+Y34,Event of undetermined intent,anxmoodsh
+X60,Intentional self-harm,anxmoodsh
+X61,Intentional self-harm,anxmoodsh
+X62,Intentional self-harm,anxmoodsh
+X63,Intentional self-harm,anxmoodsh
+X64,Intentional self-harm,anxmoodsh
+X65,Intentional self-harm,anxmoodsh
+X66,Intentional self-harm,anxmoodsh
+X67,Intentional self-harm,anxmoodsh
+X670,Intentional self-harm,anxmoodsh
+X671,Intentional self-harm,anxmoodsh
+X672,Intentional self-harm,anxmoodsh
+X673,Intentional self-harm,anxmoodsh
+X674,Intentional self-harm,anxmoodsh
+X678,Intentional self-harm,anxmoodsh
+X679,Intentional self-harm,anxmoodsh
+X68,Intentional self-harm,anxmoodsh
+X69,Intentional self-harm,anxmoodsh
+X70,Intentional self-harm,anxmoodsh
+X71,Intentional self-harm,anxmoodsh
+X72,Intentional self-harm,anxmoodsh
+X73,Intentional self-harm,anxmoodsh
+X74,Intentional self-harm,anxmoodsh
+X75,Intentional self-harm,anxmoodsh
+X76,Intentional self-harm,anxmoodsh
+X77,Intentional self-harm,anxmoodsh
+X78,Intentional self-harm,anxmoodsh
+X79,Intentional self-harm,anxmoodsh
+X80,Intentional self-harm,anxmoodsh
+X81,Intentional self-harm,anxmoodsh
+X82,Intentional self-harm,anxmoodsh
+X83,Intentional self-harm,anxmoodsh
+X84,Intentional self-harm,anxmoodsh
+Y870,Sequelae of intentional self harm,anxmoodsh
+Y872,Sequelae of events of undetermined intent,anxmoodsh
+F44,Dissociative disorder,dissociative disorder
+F440,Dissociative amnesia,dissociative disorder
+F441,Dissociative fugue,dissociative disorder
+F442,Dissociative stupor,dissociative disorder
+F443,Trance and possession disorders,dissociative disorder
+F444,Dissocative motor disorder,dissociative disorder
+F445,Dissociative convulsions,dissociative disorder
+F446,Dissociative anasthaesia and sensory loss,dissociative disorder
+F447,Mixed dissociative disorder,dissociative disorder
+F448,Other dissociative disorder,dissociative disorder
+F449,"Dissociative disorder, unspecified",dissociative disorder
+F50,Eating disorders,eating disorder
+F500,Anorexia nervosa,eating disorder
+F501,Atypical anorexia nervosa,eating disorder
+F502,Bulimia nervosa,eating disorder
+F503,Atypical bulimia nervosa,eating disorder
+F504,Overeating associated with other psychological disturbance,eating disorder
+F505,Vomiting associated with other psychological disturbance,eating disorder
+F508,Other eating disorder,eating disorder
+F509,"Eating disorder, unspecified",eating disorder
+F42,Obsessive-compulsive disorder,ocd
+F420,Predominantly obsessional thoughts or ruminations,ocd
+F421,Predominantly compulsive acts,ocd
+F422,Mixed obsessional thoughts and acts,ocd
+F428,Other obsessive compulsive disorder,ocd
+F429,"Obsessive-compulsive disorder, unspecified",ocd
+F431,Post traumatic stress disorder,ptsd
+F60,Specific personality disorders,personality disorder
+F600,Paranoid personality disorder,personality disorder
+F601,Schizoid personality disorder,personality disorder
+F602,Dissocial personality disorder,personality disorder
+F603,Emotionally unstable personality disorder,personality disorder
+F604,Histrionic personality disorder,personality disorder
+F605,Anankastic personality disorder,personality disorder
+F606,Anxious personality disorder,personality disorder
+F607,Dependent personality disorder,personality disorder
+F608,Other specified personality disorder,personality disorder
+F609,"Personality disorder, unspecified",personality disorder
+F61,Mixed and other personality disorder,personality disorder

@@ -1,0 +1,49 @@
+﻿ICD10_code,Code_description,Cat
+F20,Schizophrenia,schizophrenia
+F200,Paranoid schizophrenia,schizophrenia
+F201,Hebephrenic schizophrenia,schizophrenia
+F202,Catatonic schizophrenia,schizophrenia
+F203,Undifferentiated schizophrenia,schizophrenia
+F204,Post-schizophrenic depression,schizophrenia
+F205,Residual schizophrenia,schizophrenia
+F206,Simple schizophrenia,schizophrenia
+F208,Other schizophrenia,schizophrenia
+F209,Schizophrenia unspecified,schizophrenia
+F21,Schizotypal disorder,other psychosis
+F22,Persistent delusional disorders,other psychosis
+F220,Delusional disorder,other psychosis
+F228,Other persistent delusional disorder,other psychosis
+F229,"Persistent delusional disorder, unspecified",other psychosis
+F23,Acute and transient psychotic disorders,other psychosis
+F230,Acute polymorphic psychotic disorders,other psychosis
+F231,Acute polymorphic psychotic disorders with symptoms of schizophrenia,other psychosis
+F232,Acute schizophrenia-like psychotic disorder,other psychosis
+F233,Other acute predominantly delusional psychotic disorder,other psychosis
+F238,Other acute and transient psychotic disorder,other psychosis
+F239,"Acute and transient psychotic disorder, unspecified",other psychosis
+F24,Induced delusional disorder,other psychosis
+F25,Schizoaffective disorder,other psychosis
+F250,"Schizoaffective disorder, manic type",other psychosis
+F251,"Schizoaffective disorder, depressive type",other psychosis
+F252,"Schizoaffective disorder, mixed type",other psychosis
+F258,Other schizoaffective disorder,other psychosis
+F259,Schizoaffective disorder unspecified,other psychosis
+F28,Other nonorganic psychotic disorders,other psychosis
+F29,Unspecified nonorganic psychotic disorders,other psychosis
+F30,Manic episode,bipolar
+F300,Hypomania,bipolar
+F301,Mania without psychotic symptoms,bipolar
+F302,Mania with psychotic symptoms,bipolar
+F308,Other manic episodes,bipolar
+F309,"Manic episode, unspecified",bipolar
+F31,Bipolar affective disorder,bipolar
+F310,"Bipolar affective disorder, current episode hypomanic",bipolar
+F311,"Bipolar affective disorder, current episode manic without psychotic symptoms",bipolar
+F312,"Bipolar affective disorder, current episode manic with psychotic symptoms",bipolar
+F313,"Bipolar affective disorder, current episode mild or moderate depression",bipolar
+F314,"Bipolar affective disorder, current episode severe depression without psychotic symptoms",bipolar
+F315,"Bipolar affective disorder, current episode severe depression with psychotic symptoms",bipolar
+F316,"Bipolar affective disorder, current episode mixed",bipolar
+F317,"Bipolar affective disorder, currently in remission",bipolar
+F318,Other bipolar affective disorder,bipolar
+F319,"Bipolar affective disorder, unspecified",bipolar
